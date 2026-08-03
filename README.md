@@ -1,22 +1,24 @@
 # Hi, I'm Samuel Nnaeto 👋
 
-### AI tooling builder · Workflow automation specialist · Internal systems operator
+### AI tooling builder · Workflow automation specialist · Desktop and browser tools
 
-I build **AI-native internal tools, workflow automation systems, desktop utilities, browser tooling, and MCP-style agent integrations** for real operational work.
+I build **AI-native tools, workflow automation systems, desktop utilities, browser tooling, and MCP-style agent integrations** for real operational work.
 
 My strongest work sits where business process meets software: repeated manual tasks, fragile handoffs, reporting friction, support bottlenecks, and tools that teams actually need to use every day.
 
 > **I turn messy operations into reliable tools — then use AI agents, automation, and custom software to make the work faster, clearer, and easier to repeat.**
+
+> This profile contains public projects and general technical interests. Employer-specific systems, data, and confidential implementation details are not published here.
 
 ---
 
 ## 🚀 What I build
 
 - **AI tooling and agent workflows** — MCP servers, local agent bridges, browser/tool surfaces, context systems, and Claude/Codex-oriented workflows.
-- **Workflow automation** — n8n-style automations, reporting pipelines, ClickUp tooling, API integrations, and internal process systems.
+- **Workflow automation** — API integrations, data pipelines, task systems, and repeatable process automation.
 - **Desktop productivity apps** — Windows/.NET/WPF tools for dictation, transcription, local-first utilities, and human-in-the-loop workflows.
 - **Browser and capture tools** — Chrome extensions, DOM-to-Markdown exporters, page capture utilities, and web-to-AI handoff workflows.
-- **Business systems** — practical software for support operations, documentation, reporting, task tracking, and team execution.
+- **Practical software** — tools for documentation, task tracking, and reliable team execution.
 
 ---
 
@@ -29,34 +31,20 @@ That includes:
 - local machine-control gateways for AI agents
 - MCP servers and agent-accessible tool surfaces
 - AI dictation and transcription products
-- ClickUp / workflow / reporting automation
+- workflow and API automation
 - Chrome extension tooling for research and capture
 - agent-first design and implementation workflows
 
 ---
 
-## 🧩 Flagship work
+## 🧩 Public work
 
-Some of my strongest work is private or internal, but the build themes are consistent:
-
-### MachineBridge
-**Local machine-control gateway for AI agents.**  
-A Windows automation bridge for agent clients, combining MCP, UI Automation, screenshots, raw input fallback, verification logic, locator confidence, audit logs, and local safety controls.
-
-### AirType
+### [AirType](https://github.com/samonjoat/AirType)
 **AI voice dictation and transcription for Windows.**  
 A WPF desktop app with global hotkeys, floating capture UI, multi-provider transcription, prompt profiles, local SQLite history, and workflow-specific transcription modes.
 
-### Slate
-**Agent-first design canvas.**  
-A desktop design surface that gives coding agents a structured canvas, layout tools, visual verification loops, and JSX export paths instead of forcing them to design blindly in prose.
-
-### clickup-mcp-cli
-**ClickUp CLI + MCP server for agent workflows.**  
-Tooling for Claude Desktop, Claude web, and Claude Code workflows, with connector-specific behavior, compact tool descriptions, attachment-routing safeguards, and practical MCP hardening.
-
-### Browser / capture / memory tooling
-Chrome extensions, real-browser agent bridges, DOM-to-Markdown exporters, semantic memory systems, and utilities that move web context into AI workflows with less copy-paste friction.
+### Other build themes
+I also explore local agent bridges, MCP integrations, browser capture utilities, and agent-first developer workflows.
 
 ---
 
@@ -83,7 +71,6 @@ Chrome extensions, real-browser agent bridges, DOM-to-Markdown exporters, semant
 ![Groq](https://img.shields.io/badge/Groq-F55036)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-101010)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?logo=clickup&logoColor=white)
 
 ---
 
@@ -93,7 +80,7 @@ Chrome extensions, real-browser agent bridges, DOM-to-Markdown exporters, semant
 flowchart LR
     A[Operational friction] --> B[Map the workflow]
     B --> C[Find repeated manual work]
-    C --> D[Build internal tool or automation]
+    C --> D[Build tool or automation]
     D --> E[Connect APIs, data, and UI]
     E --> F[Add AI where it improves speed or judgment]
     F --> G[Make it usable in the real workflow]
@@ -110,7 +97,7 @@ flowchart LR
 
 ## 🔎 Keywords that describe my work
 
-`AI tooling` · `workflow automation` · `internal tools` · `MCP servers` · `agent workflows` · `business systems` · `desktop apps` · `Windows automation` · `browser extensions` · `Chrome extensions` · `Python automation` · `TypeScript tooling` · `C#/.NET` · `WPF` · `n8n` · `ClickUp automation` · `OpenAI` · `Anthropic Claude` · `Gemini` · `OpenRouter` · `agentic systems` · `operational software`
+`AI tooling` · `workflow automation` · `MCP servers` · `agent workflows` · `desktop apps` · `Windows automation` · `browser extensions` · `Chrome extensions` · `Python automation` · `TypeScript tooling` · `C#/.NET` · `WPF` · `n8n` · `OpenAI` · `Anthropic Claude` · `Gemini` · `OpenRouter` · `agentic systems` · `operational software`
 
 ---
 
@@ -122,7 +109,7 @@ flowchart LR
 
 ## 📫 Best reasons to reach out
 
-- You need internal tools that remove repeated operational pain.
+- You need practical tools that remove repeated operational pain.
 - You are building AI-assisted workflows and need practical tooling around them.
 - You want browser, desktop, or MCP surfaces that make agents more useful in real work.
 - You care more about shipped systems than buzzwords.
